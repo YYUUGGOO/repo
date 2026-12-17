@@ -1,0 +1,6 @@
+#!/bin/sh
+# Unregisters the settings app before its files are removed. Runs on remove and upgrade.
+if command -v uicache >/dev/null 2>&1; then
+    uicache -u /Applications/ScreenSaverClockSettings.app || true
+fi
+exit 0

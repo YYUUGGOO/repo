@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Marks the app as a platform application (system-level app, installed in /Applications). -->
+	<key>platform-application</key>
+	<true/>
+	<!-- Not confined by the app sandbox, so the app can write the settings plist in
+	     /var/mobile/Library/Preferences. -->
+	<key>com.apple.private.security.no-sandbox</key>
+	<true/>
+	<!-- Not given a private app container, so the app's files are not redirected into one. -->
+	<key>com.apple.private.security.no-container</key>
+	<true/>
+</dict>
+</plist>

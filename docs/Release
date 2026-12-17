@@ -1,0 +1,19 @@
+Origin: yuugo's Repo
+Label: yuugo's Repo
+Suite: stable
+Codename: yuugo
+Version: 1.0
+Architectures: appletvos-arm64 iphoneos-arm iphoneos-arm64
+Components: main
+Description: Tweaks by yuugo for jailbroken Apple TVs and iOS devices.
+Date: Thu, 17 Dec 2026 19:21:37 UTC
+MD5Sum:
+ acf8bb88a27a61076a40cc8e1e1a77a7 863 Packages
+ 57e028a6b359e571c17deb76abe7350a 479 Packages.gz
+ d3f3cadc6afcfa8908bab6005174cf6e 550 Packages.bz2
+ 6ef4a8471c132da3d80831bb3f077403 556 Packages.xz
+SHA256:
+ 38222196f1aab5d433091f9969f6af3cd94c4f45d169267cbeb8e1515ca3e67c 863 Packages
+ a001c70dcc055dace507200e85d79ce513d30c5b1bdb2cb75e6f5a96e8728149 479 Packages.gz
+ 4647eeb212cf1f4d17eb9a616f5faacb49d18f1a9ad291a05b0b17aeabf9852b 550 Packages.bz2
+ 299ad54fbaff8a66fb651f76c8df700f3cc066594a7e1cedfef7ef2d0d37a813 556 Packages.xz

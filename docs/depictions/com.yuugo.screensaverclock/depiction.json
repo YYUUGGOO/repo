@@ -1,0 +1,36 @@
+{
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Details",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Screen Saver Clock shows a large clock and date on the tvOS screensaver. Use the settings app to choose where it sits and how it looks.\n\n- Position: nine presets (default top right), with fine horizontal and vertical offsets, kept on screen.\n- Text: font family, weight, size, colour and opacity, with optional shadow.\n- Time: automatic, 12-hour or 24-hour, optional seconds and AM/PM.\n- Date: off, long, short, numeric, ISO, or your own pattern. Optionally shown above the time.\n- Burn-in protection: the clock drifts slowly, one step per minute. Turn it off in the settings if you prefer a fixed position.\n- Preview: the settings app shows a live preview, and \"Show screen saver now\" starts the screensaver to check the result.\n\nSettings are kept when the package is removed.\n\nTested on: tvOS 26.6.1, Apple TV HD, palera1n (rootful) with ElleKit.\nNot tested: rootless jailbreaks.\n"
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 12,
+          "itemSize": "{320, 180}",
+          "screenshots": [
+            {
+              "url": "https://yyuuggoo.github.io/repo/depictions/com.yuugo.screensaverclock/screenshot.png",
+              "accessibilityText": "Screen Saver Clock on the Apple TV screensaver"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "Changelog",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "## 1.0.0\n\n- Settings app \"Screen Saver Clock\" with live preview.\n- Configurable position, offsets, font, weight, size, colour, opacity, shadow and drift.\n- Time and date formats, including a custom date pattern.\n- Settings saved to a plist and applied live to a running screensaver.\n- \"Show screen saver now\" in the settings app.\n\n## 0.2.1\n\n- Settings list shows the current value for each setting.\n- Turning drift off returns the clock to its anchor at once.\n\n## 0.2.0\n\n- Settings app added. Clock position and style can be changed.\n\n## 0.1.0\n\n- First build: clock overlay on the tvOS screensaver.\n"
+        }
+      ]
+    }
+  ]
+}

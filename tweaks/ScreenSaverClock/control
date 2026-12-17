@@ -1,0 +1,12 @@
+Package: com.yuugo.screensaverclock
+Name: Screen Saver Clock
+Version: 1.0.0
+Architecture: appletvos-arm64
+Description: Adds a configurable clock to the tvOS screensaver, with a settings app for position, font, and date and time formats.
+Author: yuugo
+Maintainer: yuugo
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Icon: https://yyuuggoo.github.io/repo/depictions/com.yuugo.screensaverclock/icon.png
+Depiction: https://yyuuggoo.github.io/repo/depictions/com.yuugo.screensaverclock/
+SileoDepiction: https://yyuuggoo.github.io/repo/depictions/com.yuugo.screensaverclock/depiction.json

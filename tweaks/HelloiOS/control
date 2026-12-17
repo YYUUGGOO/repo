@@ -1,0 +1,9 @@
+Package: com.example.helloios
+Name: HelloiOS
+Version: 0.0.1
+Architecture: iphoneos-arm
+Description: Sample Logos tweak that logs when SpringBoard finishes launching.
+Maintainer: Your Name <you@example.com>
+Author: Your Name <you@example.com>
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)

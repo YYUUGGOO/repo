@@ -1,0 +1,9 @@
+Package: com.example.hellotv
+Name: HelloTV
+Version: 0.0.1
+Architecture: appletvos-arm64
+Description: Sample Logos tweak for tvOS that logs when it loads into PineBoard.
+Maintainer: Your Name <you@example.com>
+Author: Your Name <you@example.com>
+Section: Tweaks
+Depends: mobilesubstrate

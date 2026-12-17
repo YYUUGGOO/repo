@@ -1,0 +1,7 @@
+#!/bin/sh
+# Registers the settings app with SpringBoard/PineBoard. Runs on install and upgrade.
+# Errors are ignored: a failed registration must not fail the package.
+if command -v uicache >/dev/null 2>&1; then
+    uicache -p /Applications/ScreenSaverClockSettings.app || true
+fi
+exit 0

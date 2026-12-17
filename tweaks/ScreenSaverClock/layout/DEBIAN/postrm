@@ -1,0 +1,8 @@
+#!/bin/sh
+# After removal. The user's settings plist (/var/mobile/Library/Preferences/
+# com.yuugo.screensaverclock.plist) is deliberately left in place. Unregistering again is
+# harmless if prerm already did it.
+if command -v uicache >/dev/null 2>&1; then
+    uicache -u /Applications/ScreenSaverClockSettings.app >/dev/null 2>&1 || true
+fi
+exit 0

@@ -1,0 +1,18 @@
+.theos/
+packages/
+.venv/
+.DS_Store
+
+# Build output. Debs are ignored except the published ones in docs/debs/.
+*.deb
+!docs/debs/*.deb
+build/
+*.app/
+*.car
+*.o
+*.dSYM/
+tweaks/*/App/build/
+tweaks/*/tests/build/
+
+# Local tool settings
+.claude/

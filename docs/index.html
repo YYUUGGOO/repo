@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>yuugo's Repo</title>
+<link rel="icon" href="RepoIcon.png">
+<style>
+.header { display: flex; align-items: center; gap: 18px; }
+.header h1 { margin: 0; }
+.header p { margin: 4px 0 0; }
+img.app-icon { width: 88px; height: 88px; border-radius: 20px; flex: 0 0 88px; }
+.card.shot { padding: 0; overflow: hidden; background: transparent; box-shadow: none; }
+:root { color-scheme: light dark; }
+body { margin: 0; font: 17px/1.5 -apple-system, system-ui, sans-serif; background: #f5f5f7; color: #1d1d1f; }
+main { max-width: 760px; margin: 0 auto; padding: 40px 24px 64px; }
+h1 { font-size: 32px; margin: 0 0 8px; }
+h2 { font-size: 22px; margin: 32px 0 12px; }
+p.lead { color: #515154; margin: 0 0 24px; }
+.card { background: #fff; border-radius: 14px; padding: 20px 22px; margin: 16px 0; box-shadow: 0 1px 2px rgba(0,0,0,.06); }
+code, .address { font: 15px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; word-break: break-all; }
+.address { display: block; padding: 12px 14px; background: #f0f0f3; border-radius: 10px; margin: 10px 0 14px; }
+button, .button { font: inherit; border: 0; border-radius: 10px; padding: 10px 16px; background: #0071e3; color: #fff;
+  text-decoration: none; display: inline-block; cursor: pointer; margin: 4px 8px 4px 0; }
+button.secondary { background: #e8e8ed; color: #1d1d1f; }
+ol li, ul li { margin: 4px 0; }
+.pkg h3 { margin: 0 0 4px; font-size: 19px; }
+.muted { color: #6e6e73; font-size: 15px; }
+a { color: #0066cc; }
+.pkg img.icon { width: 56px; height: 56px; border-radius: 12px; float: left; margin: 0 14px 0 0; }
+@media (prefers-color-scheme: dark) {
+  body { background: #000; color: #f5f5f7; }
+  .card { background: #1c1c1e; box-shadow: none; }
+  .address { background: #2c2c2e; }
+  p.lead, .muted { color: #a1a1a6; }
+  button.secondary { background: #3a3a3c; color: #f5f5f7; }
+  a { color: #64b5ff; }
+}
+</style>
+</head>
+<body>
+<main>
+<h1>yuugo's Repo</h1>
+<p class="lead">Tweaks by yuugo for jailbroken Apple TVs and iOS devices. Add this address in your package manager.</p>
+
+<section class="card">
+<h2 style="margin-top:0">Repository address</h2>
+<code class="address" id="repo-url">https://yyuuggoo.github.io/repo/</code>
+<button id="copy" type="button">Copy address</button>
+<a class="button secondary" href="purepkg://addrepo/https://yyuuggoo.github.io/repo/">Add to PurePKG</a>
+<h2>Add it in PurePKG</h2>
+<ol>
+<li>Copy the address above.</li>
+<li>In PurePKG, open Browse and choose Add Repo.</li>
+<li>Paste the address and confirm.</li>
+</ol>
+</section>
+
+<h2>Packages</h2>
+<div class="card pkg"><img class="icon" src="depictions/com.yuugo.screensaverclock/icon.png" alt=""><h3>Screen Saver Clock <span class="muted">1.0.0</span></h3><p class="muted">Adds a configurable clock to the tvOS screensaver, with a settings app for position, font, and date and time formats.</p><a href="depictions/com.yuugo.screensaverclock/">Details</a></div>
+
+<h2>Compatibility</h2>
+<p class="muted">Packages in this repo are built for tvOS (appletvos-arm64). Tested on tvOS 26.6.1, Apple TV HD, palera1n (rootful) with ElleKit. Rootless is not tested.</p>
+</main>
+<script>
+(function () {
+  var button = document.getElementById('copy');
+  var text = document.getElementById('repo-url').textContent;
+  button.addEventListener('click', function () {
+    function done(ok) { button.textContent = ok ? 'Copied' : 'Copy failed'; setTimeout(function () { button.textContent = 'Copy address'; }, 1600); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+    } else {
+      done(false);
+    }
+  });
+})();
+</script>
+</body>
+</html>
